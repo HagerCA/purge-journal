@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 21-Day Purge Journal · Christopher Hager</title>
+
+<!-- Quiet publish: search engines skip this page, the link works for anyone it is sent to.
+     Kept quiet because the PDF version is the lead magnet behind the email form on cahager.com.
+     To make it indexable: change this meta to "index, follow" and delete robots.txt. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+
+<meta name="author" content="Christopher Hager">
+<meta name="description" content="Clear the noise. Hear your soul. Twenty-one days, five to fifteen minutes a day, and a fire every seven.">
+<meta property="og:title" content="The 21-Day Purge Journal">
+<meta property="og:description" content="Clear the noise. Hear your soul.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#1B0C20">
+
+<style>
+/* ── Self-hosted type. Nothing here reaches the internet. ───────────── */
+@font-face{font-family:'Space Grotesk';src:url('./fonts/SpaceGrotesk-a57c9413.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap;}
+@font-face{font-family:'Space Grotesk';src:url('./fonts/SpaceGrotesk-e911c2d9.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'DM Sans';src:url('./fonts/DMSans-f6298972.woff2') format('woff2');font-weight:100 1000;font-style:normal;font-display:swap;}
+@font-face{font-family:'DM Sans';src:url('./fonts/DMSans-151a53ae.woff2') format('woff2');font-weight:100 1000;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:'Instrument Serif';src:url('./fonts/InstrumentSerif-99cc6edf.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Instrument Serif';src:url('./fonts/InstrumentSerif-fa1a1a83.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;}
+
+:root{
+  --crown:#1B0C20;
+  --crown-2:#2A1130;
+  --deep:#140818;
+  --mirror:#E7E7E7;
+  --warm:#EFE7DA;
+  --warm-2:rgba(239,231,218,.72);
+  --warm-3:rgba(239,231,218,.5);
+  --ankh:#A57626;
+  --ankh-hi:#D9A648;
+  --triton:#7C2D50;
+  --mystic:#3B1A4C;
+  --gaia:#1D3237;
+  --flame:#E8732A;
+  --water:#5FC0AE;
+  --line:rgba(217,166,72,.26);
+  --display:'Instrument Serif',Georgia,serif;
+  --head:'Space Grotesk',"Helvetica Neue",Arial,sans-serif;
+  --body:'DM Sans',-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--crown);color:var(--warm);
+  font-family:var(--body);font-size:18.5px;line-height:1.72;
+}
+.wrap{max-width:740px;margin:0 auto;padding:0 26px;}
+a{color:var(--ankh-hi);text-decoration-color:rgba(217,166,72,.4);text-underline-offset:3px;}
+a:hover{text-decoration-color:var(--ankh-hi);}
+
+/* ── Hero ───────────────────────────────────────────────────────────── */
+.hero{
+  position:relative;overflow:hidden;color:var(--mirror);text-align:center;
+  background:radial-gradient(ellipse 120% 100% at 50% 40%, #1B0C20 0%, #2A1130 48%, #7C2D50 100%);
+  padding:56px 0 70px;
+}
+.hero::after,.panel::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;
+  background-image:radial-gradient(rgba(231,231,231,.1) 1px, transparent 1.2px);
+  background-size:7px 7px;
+}
+.hero > *,.panel > *{position:relative;z-index:1;}
+.fol{width:150px;height:150px;display:block;margin:0 auto 26px;opacity:.95;}
+.fol circle{fill:none;stroke:var(--ankh-hi);stroke-width:.9;}
+.fol .ring{stroke-width:1.3;}
+.fol .dash{stroke-dasharray:3 4;stroke-width:1;opacity:.8;}
+.hero img.mark{width:44px;height:auto;display:block;margin:0 auto 24px;opacity:.95;}
+.kicker{
+  font-family:var(--head);font-size:11px;font-weight:600;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--ankh-hi);margin:0 0 16px;
+}
+h1{
+  font-family:var(--display);font-weight:400;font-size:clamp(2.9rem,10vw,5.1rem);
+  line-height:.96;letter-spacing:-.02em;margin:0 0 20px;color:#fff;
+}
+h1 em{font-style:italic;color:var(--ankh-hi);}
+.dek{font-size:1.08rem;line-height:1.6;max-width:30em;margin:0 auto;color:rgba(231,231,231,.78);}
+.byline{
+  margin-top:30px;padding-top:20px;border-top:1px solid rgba(165,118,38,.34);
+  display:inline-block;font-family:var(--head);font-size:11px;letter-spacing:.22em;
+  text-transform:uppercase;color:rgba(231,231,231,.62);
+}
+
+.order{display:flex;justify-content:center;margin:42px auto 0;max-width:520px;text-align:left;}
+.step{flex:1;padding:0 16px;}
+.step + .step{border-left:1px solid rgba(165,118,38,.3);}
+.step .n{font-family:var(--display);font-size:2.3rem;line-height:1;display:block;margin-bottom:6px;color:var(--ankh-hi);}
+.step .w{font-family:var(--head);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#fff;display:block;margin-bottom:6px;}
+.step .d{font-size:.84rem;line-height:1.45;color:rgba(231,231,231,.58);display:block;}
+
+/* ── Jump nav ───────────────────────────────────────────────────────── */
+.jump{
+  position:sticky;top:0;z-index:40;background:rgba(27,12,32,.94);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.jump .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none;}
+.jump a{
+  flex:none;font-family:var(--head);font-size:11px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--warm-2);text-decoration:none;padding:7px 11px;border-radius:30px;
+}
+.jump a:hover,.jump a.on{color:var(--crown);background:var(--ankh-hi);}
+
+/* ── Body ───────────────────────────────────────────────────────────── */
+main{padding:30px 0 40px;}
+main p{margin:0 0 1.2em;}
+.lead{font-size:1.2rem;line-height:1.62;color:#fff;}
+strong{color:#fff;font-weight:700;}
+.sec{padding-top:70px;scroll-margin-top:40px;}
+.sec .glyph{display:block;height:30px;width:auto;margin:0 0 14px;opacity:.85;}
+.eyebrow{font-family:var(--head);font-size:10.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ankh-hi);margin:0 0 8px;}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,6vw,2.7rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 .55em;color:#fff;}
+h2 em{color:var(--ankh-hi);}
+h3{font-family:var(--head);font-weight:600;font-size:1.06rem;letter-spacing:.01em;margin:0 0 .4em;color:#fff;}
+
+blockquote{
+  margin:2em 0;padding:4px 0 4px 24px;border-left:3px solid var(--ankh);
+  font-family:var(--display);font-size:1.45rem;line-height:1.4;color:#fff;
+}
+blockquote cite{display:block;font-family:var(--head);font-style:normal;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--warm-3);margin-top:12px;}
+
+/* ── Week cards ─────────────────────────────────────────────────────── */
+.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:1.6em 0 .6em;}
+.week{
+  border:1px solid rgba(231,231,231,.1);border-top:3px solid var(--c);border-radius:6px;
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));padding:20px 18px 18px;
+}
+.week .days{font-family:var(--head);font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--c);}
+.week .name{font-family:var(--display);font-size:1.7rem;line-height:1.1;color:#fff;margin:6px 0 4px;}
+.week .min{font-family:var(--head);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--warm-3);margin-bottom:10px;}
+.week p{font-size:.95rem;line-height:1.55;color:var(--warm-2);margin:0;}
+
+/* ── Tracker and timer ──────────────────────────────────────────────── */
+.tool{
+  border:1px solid var(--line);border-radius:8px;background:rgba(42,17,48,.55);
+  padding:24px 22px;margin:1.6em 0;
+}
+.tool .row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:16px;}
+.tool label.small{font-family:var(--head);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--warm-2);}
+input[type=date],input[type=text],input[type=email],textarea{
+  font:inherit;font-size:1rem;color:#fff;background:var(--deep);
+  border:1px solid rgba(231,231,231,.18);border-radius:5px;padding:9px 11px;
+}
+input[type=date]{color-scheme:dark;}
+input:focus,textarea:focus{outline:2px solid var(--ankh-hi);outline-offset:1px;}
+.status{font-size:.98rem;color:#fff;}
+.status b{color:var(--ankh-hi);}
+.grid21{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;}
+.day{
+  position:relative;aspect-ratio:1;border-radius:6px;cursor:pointer;
+  border:1px solid rgba(231,231,231,.14);background:var(--deep);color:var(--warm-2);
+  font-family:var(--head);font-weight:600;font-size:1rem;display:flex;align-items:center;justify-content:center;
+  transition:background .15s,border-color .15s,transform .1s;
+}
+.day:hover{border-color:var(--ankh-hi);}
+.day:active{transform:scale(.96);}
+.day.fire{border-color:rgba(232,115,42,.55);}
+.day.fire::after{content:"";position:absolute;top:5px;right:6px;width:7px;height:10px;background:var(--flame);border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;opacity:.85;}
+.day.done{background:linear-gradient(160deg,var(--ankh-hi),var(--ankh));color:var(--crown);border-color:var(--ankh-hi);}
+.day.today{outline:2px solid #fff;outline-offset:2px;}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:.84rem;color:var(--warm-3);}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;}
+
+.btn{
+  font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid var(--ankh-hi);background:transparent;color:var(--ankh-hi);
+  padding:10px 16px;border-radius:30px;cursor:pointer;text-decoration:none;display:inline-block;
+}
+.btn:hover,.btn.on{background:var(--ankh-hi);color:var(--crown);}
+.btn.solid{background:var(--ankh-hi);color:var(--crown);}
+.btn.solid:hover{background:#E8BC63;}
+.btn.ghost{border-color:rgba(231,231,231,.3);color:var(--warm-2);}
+.btn.ghost:hover{background:rgba(231,231,231,.12);color:#fff;}
+.clock{font-family:var(--display);font-size:3.4rem;line-height:1;color:#fff;min-width:3.2em;font-variant-numeric:tabular-nums;}
+.clock.end{color:var(--ankh-hi);}
+
+/* ── Panels ─────────────────────────────────────────────────────────── */
+.panel{
+  position:relative;overflow:hidden;border-radius:8px;text-align:center;
+  background:radial-gradient(ellipse 140% 120% at 50% 40%, #2A1130 0%, #1B0C20 55%, #7C2D50 140%);
+  border:1px solid var(--line);padding:42px 30px;margin:2.2em 0;
+}
+.panel img{height:34px;width:auto;margin:0 auto 18px;display:block;opacity:.9;}
+.panel .tag{font-family:var(--head);font-size:10.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ankh-hi);margin:0 0 16px;}
+.spoken{font-family:var(--display);font-size:clamp(1.4rem,4.4vw,1.9rem);line-height:1.42;color:#fff;margin:0;}
+.spoken span{display:block;}
+.spoken em{color:var(--ankh-hi);}
+
+.need{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:1.4em 0;}
+.need div{border:1px solid rgba(231,231,231,.1);border-radius:6px;padding:14px 14px 12px;background:rgba(255,255,255,.025);}
+.need b{display:block;font-family:var(--head);font-size:.95rem;color:#fff;}
+.need span{font-size:.86rem;color:var(--warm-3);line-height:1.4;display:block;margin-top:2px;}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:1.4em 0;}
+.split > div{border-radius:6px;padding:20px 20px 16px;border:1px solid rgba(231,231,231,.1);}
+.split .f{background:linear-gradient(170deg,rgba(232,115,42,.16),rgba(232,115,42,.02));border-top:3px solid var(--flame);}
+.split .w{background:linear-gradient(170deg,rgba(95,192,174,.15),rgba(95,192,174,.02));border-top:3px solid var(--water);}
+.split p{font-size:.96rem;line-height:1.55;color:var(--warm-2);margin:0;}
+
+/* ── Despacho ───────────────────────────────────────────────────────── */
+.despacho{
+  border:1px solid rgba(213,138,155,.3);border-radius:8px;
+  background:linear-gradient(180deg,rgba(124,45,80,.22),rgba(59,26,76,.12));
+  padding:28px 26px 10px;margin:1.8em 0;
+}
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:1.2em 0 1.6em;}
+.terms div{background:rgba(20,8,24,.6);border-radius:6px;padding:13px 14px;}
+.terms b{display:block;font-family:var(--display);font-size:1.35rem;font-weight:400;color:var(--ankh-hi);line-height:1.1;}
+.terms span{font-size:.86rem;line-height:1.4;color:var(--warm-2);display:block;margin-top:4px;}
+.try{border-left:3px solid var(--ankh-hi);padding:4px 0 4px 20px;margin:1.6em 0;}
+.try .tag{font-family:var(--head);font-size:10.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ankh-hi);margin:0 0 8px;}
+.note{font-size:.92rem;color:var(--warm-3);font-style:italic;}
+.links{list-style:none;padding:0;margin:1em 0 1.6em;display:grid;gap:10px;}
+.links a{
+  display:block;text-decoration:none;border:1px solid rgba(231,231,231,.12);border-radius:6px;
+  padding:14px 16px;background:rgba(20,8,24,.5);transition:border-color .15s,background .15s;
+}
+.links a:hover{border-color:var(--ankh-hi);background:rgba(42,17,48,.8);}
+.links .t{display:block;color:#fff;font-family:var(--head);font-weight:600;font-size:1rem;}
+.links .s{display:block;font-size:.86rem;color:var(--warm-3);margin-top:3px;line-height:1.45;}
+.links .k{font-family:var(--head);font-size:9.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ankh-hi);margin-right:8px;}
+
+/* ── Testimonials ───────────────────────────────────────────────────── */
+.voices{display:grid;gap:12px;margin:2em 0;}
+.voice{
+  background:linear-gradient(100deg,var(--ankh),#8A6020);color:#fff;border-radius:6px;
+  padding:16px 22px;font-family:var(--display);font-size:1.4rem;line-height:1.35;
+}
+.voice:nth-child(2){margin-left:8%;}
+.voice:nth-child(3){margin-left:3%;}
+
+/* ── FAQ ────────────────────────────────────────────────────────────── */
+details{border-bottom:1px solid rgba(231,231,231,.1);}
+details:first-of-type{border-top:1px solid rgba(231,231,231,.1);}
+summary{
+  cursor:pointer;list-style:none;padding:17px 34px 17px 0;position:relative;
+  font-family:var(--head);font-weight:600;font-size:1.04rem;color:#fff;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.5rem;font-weight:300;color:var(--ankh-hi);}
+details[open] summary::after{content:"\2212";}
+details p{color:var(--warm-2);margin:0 0 18px;}
+
+/* ── Share form ─────────────────────────────────────────────────────── */
+.share{
+  border:1px solid var(--line);border-radius:10px;
+  background:radial-gradient(ellipse 120% 90% at 50% 0%, rgba(217,166,72,.12), transparent 60%), #22102A;
+  padding:32px 26px 28px;margin:1.8em 0;
+}
+.q{margin:0 0 26px;}
+.q .qn{font-family:var(--head);font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ankh-hi);}
+.q .qt{display:block;font-family:var(--display);font-size:1.5rem;line-height:1.25;color:#fff;margin:4px 0 4px;}
+.q .qh{display:block;font-size:.9rem;color:var(--warm-3);margin-bottom:12px;}
+.scale{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;}
+.scale label{cursor:pointer;}
+.scale input{position:absolute;opacity:0;pointer-events:none;}
+.scale span{
+  display:inline-block;font-size:.88rem;padding:8px 13px;border-radius:30px;
+  border:1px solid rgba(231,231,231,.2);color:var(--warm-2);transition:all .15s;
+}
+.scale input:checked + span{background:var(--ankh-hi);border-color:var(--ankh-hi);color:var(--crown);font-weight:600;}
+.scale input:focus-visible + span{outline:2px solid #fff;outline-offset:2px;}
+textarea{width:100%;min-height:84px;resize:vertical;line-height:1.5;}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 18px;}
+.meta label{display:block;font-family:var(--head);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--warm-2);margin-bottom:6px;}
+.meta input{width:100%;}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:var(--warm-2);margin:0 0 22px;cursor:pointer;}
+.check input{margin-top:5px;accent-color:var(--ankh-hi);width:17px;height:17px;flex:none;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.copied{font-size:.9rem;color:var(--ankh-hi);}
+.voice-note{
+  display:flex;gap:16px;align-items:flex-start;margin-top:26px;padding-top:22px;
+  border-top:1px solid rgba(231,231,231,.1);
+}
+.voice-note img{height:44px;width:auto;opacity:.8;flex:none;}
+.voice-note p{margin:0;font-size:.96rem;color:var(--warm-2);}
+
+/* ── Close and footer ───────────────────────────────────────────────── */
+.close{
+  text-align:center;padding:80px 0 76px;margin-top:70px;
+  background:radial-gradient(ellipse 120% 120% at 50% 20%, #2A1130 0%, #1B0C20 60%, #7C2D50 150%);
+}
+.close .spoken{max-width:20em;margin:0 auto 26px;}
+footer{background:#120714;text-align:center;padding:44px 26px 50px;color:rgba(231,231,231,.55);font-size:.9rem;}
+footer img{width:190px;height:auto;opacity:.9;margin-bottom:16px;}
+footer .credit{font-family:var(--head);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:12px;}
+
+@media (max-width:640px){
+  body{font-size:17.5px;}
+  .weeks,.terms,.split,.meta{grid-template-columns:1fr;}
+  .order{flex-direction:column;gap:18px;max-width:280px;}
+  .step + .step{border-left:0;border-top:1px solid rgba(165,118,38,.3);padding-top:16px;}
+  .grid21{gap:6px;}
+  .voice:nth-child(n){margin-left:0;}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="fol" viewBox="-100 -100 200 200" aria-hidden="true" id="fol"></svg>
+  <img class="mark" src="./assets/mark-light.png" alt="Christopher Hager">
+  <p class="kicker">A free practice · Twenty-one days</p>
+  <h1>The 21-Day<br><em>Purge Journal</em></h1>
+  <p class="dek">Clear the noise. Hear your soul. Five to fifteen minutes a day, a pen, a legal pad, and a fire every seven days.</p>
+  <div class="byline">Christopher Hager × SAGE</div>
+
+  <div class="order" aria-label="The three weeks">
+    <div class="step"><span class="n">1–7</span><span class="w">Dump</span><span class="d">Just write. Don't reread it.</span></div>
+    <div class="step"><span class="n">8–14</span><span class="w">Flood</span><span class="d">More comes through. Let it pour.</span></div>
+    <div class="step"><span class="n">15–21</span><span class="w">Quiet</span><span class="d">Spaciousness. Keep showing up.</span></div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Sections">
+  <div class="wrap">
+    <a href="#noise">The noise</a>
+    <a href="#how">How it works</a>
+    <a href="#days">Your 21 days</a>
+    <a href="#ritual">The ritual</a>
+    <a href="#despacho">Despacho</a>
+    <a href="#why">Why</a>
+    <a href="#faq">FAQs</a>
+    <a href="#share">Day 21</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ── The noise ── -->
+  <section class="sec" id="noise">
+    <p class="eyebrow">Clear the noise</p>
+    <h2>You are not your <em>thoughts.</em></h2>
+    <p class="lead">Most of us live with a running commentary in our heads, thoughts of anger, judgment, frustration, grief, shame, or just plain noise that won't shut up. They keep us awake at night, wake us up before the alarm, and convince us that we are the thoughts themselves. Spoiler: you are not your thoughts.</p>
+    <p>The 21-Day Purge Journal is an invitation to stop letting that noise run the show. For three weeks, you'll give yourself 5 to 15 minutes a day to spill it all out in writing, raw, unfiltered, no editing, no censoring. Think of it as taking out your brain's trash so you can finally hear the whisper of your higher self.</p>
+    <p>This isn't about being poetic. In fact, the uglier the better. The kind of words that would make your Grandma clutch her pearls or your therapist raise an eyebrow. That's the dragon's fire, and it's exactly what you need to let out. Because only when it's out can it be released.</p>
+    <blockquote>
+      One of the practices I recommend most to my clients, the purge journal is how I create movement in my energy field and continuously re-calibrate with my higher truth.
+      <cite>Christopher Hager</cite>
+    </blockquote>
+  </section>
+
+  <!-- ── How it works ── -->
+  <section class="sec" id="how">
+    <img class="glyph" src="./assets/scarab-light.png" alt="">
+    <p class="eyebrow">How it works</p>
+    <h2>Three weeks, three <em>seasons.</em></h2>
+    <div class="weeks">
+      <div class="week" style="--c:#D9A648">
+        <div class="days">Days 1–7</div>
+        <div class="name">Start small</div>
+        <div class="min">5 to 10 minutes</div>
+        <p>Just dump whatever's in your head onto the page. Don't overthink it. Don't reread it. Just write.</p>
+      </div>
+      <div class="week" style="--c:#E8732A">
+        <div class="days">Days 8–14</div>
+        <div class="name">The floodgates</div>
+        <div class="min">Let it pour</div>
+        <p>More comes through, sometimes stuff you didn't even know you were carrying. You might even notice gratitude sneaking in when you least expect it.</p>
+      </div>
+      <div class="week" style="--c:#5FC0AE">
+        <div class="days">Days 15–21</div>
+        <div class="name">The quiet</div>
+        <div class="min">Consistency</div>
+        <p>Things start to quiet. Commit to the time, no matter what shows up. You'll notice a new kind of spaciousness in your mind and heart.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Tracker ── -->
+  <section class="sec" id="days">
+    <img class="glyph" src="./assets/sun-light.png" alt="">
+    <p class="eyebrow">Your 21 days</p>
+    <h2>Mark the days. <em>Keep the time.</em></h2>
+    <p>Set the day you start, tap each day once you've written, and use the timer if you want something to hold the edges of the session for you. Your marks stay on this device only. Nothing here is sent anywhere.</p>
+
+    <div class="tool">
+      <div class="row">
+        <label class="small" for="start">I started on</label>
+        <input type="date" id="start">
+        <span class="status" id="status">Pick your Day 1 and the page will keep count.</span>
+      </div>
+      <div class="grid21" id="grid" role="group" aria-label="Twenty-one days"></div>
+      <div class="legend">
+        <span><i style="background:var(--ankh-hi)"></i>Written</span>
+        <span><i style="background:var(--flame)"></i>Envelope to the fire</span>
+        <span><i style="border:2px solid #fff"></i>Today</span>
+      </div>
+    </div>
+
+    <div class="tool">
+      <div class="row" style="margin-bottom:0">
+        <div class="clock" id="clock" aria-live="polite">10:00</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <button class="btn" data-min="5">5 min</button>
+          <button class="btn on" data-min="10">10 min</button>
+          <button class="btn" data-min="15">15 min</button>
+          <button class="btn solid" id="go">Begin</button>
+          <button class="btn ghost" id="reset">Reset</button>
+        </div>
+      </div>
+      <p class="note" style="margin:14px 0 0">A soft bell rings when the time is up. Keep your eyes on the page, not the clock.</p>
+    </div>
+  </section>
+
+  <!-- ── Ritual ── -->
+  <section class="sec" id="ritual">
+    <img class="glyph" src="./assets/ankh-light.png" alt="">
+    <p class="eyebrow">The ritual</p>
+    <h2>Every seventh day, <em>give it to the fire.</em></h2>
+    <div class="need">
+      <div><b>A pen</b><span>Any pen. This isn't calligraphy.</span></div>
+      <div><b>A legal pad</b><span>Pages you're happy to burn.</span></div>
+      <div><b>Three envelopes</b><span>One for each week.</span></div>
+      <div><b>5–15 minutes</b><span>A day. Make the time; you'll never find it.</span></div>
+    </div>
+    <p>At the end of each week, on days <strong>7</strong>, <strong>14</strong> and <strong>21</strong>, take your envelope of pages and offer it to fire. As the flames rise, say:</p>
+
+    <div class="panel">
+      <img src="./assets/horus-light.png" alt="">
+      <p class="tag">Say it as it burns</p>
+      <p class="spoken"><span>I am not my thoughts.</span><span>I am not my emotions.</span><span>I am making space for something <em>more beautiful</em> to come through.</span></p>
+    </div>
+
+    <p>Watch as the fire consumes your words. This is the forest fire of your mind, clearing dead brush so new life can grow.</p>
+
+    <div class="split">
+      <div class="f"><h3>Fire</h3><p>A fire pit, a fireplace, a safe metal bowl outdoors. Let it burn down completely before you walk away.</p></div>
+      <div class="w"><h3>Or water</h3><p>A river, the ocean, a lake, or even your sink or tub. Tear the pages up and let the water carry them away. The point is to let go.</p></div>
+    </div>
+  </section>
+
+  <!-- ── Despacho ── -->
+  <section class="sec" id="despacho">
+    <img class="glyph" src="./assets/water-light.png" alt="">
+    <p class="eyebrow">Going deeper</p>
+    <h2>The fire is older than <em>the legal pad.</em></h2>
+    <p>People have been handing their prayers to the fire for a very long time. In the high Andes of Peru, the Q'ero, a Quechua people often called the last keepers of the Inca wisdom, make an offering called a <strong>despacho</strong>, from the Spanish word for "to send off." The word means both the ceremony and the bundle itself.</p>
+
+    <div class="despacho">
+      <p>A <em>paqo</em>, a medicine person of the tradition, lays out a sheet of paper and builds an offering on it, layer by layer, almost like a mandala: coca leaves breathed full of prayers, seeds for wishes to grow, flowers, sweets, a touch of gold and silver for the sun and moon. The whole thing is folded like a gift and offered to Pachamama, Mother Earth, and to the Apus, the spirits of the mountains. Most often it goes to the fire, so the prayers can rise.</p>
+      <div class="terms">
+        <div><b>Ayni</b><span>Reciprocity. Life gives to you; you give back. The heart of every despacho.</span></div>
+        <div><b>Pachamama</b><span>Mother Earth, who receives the offering.</span></div>
+        <div><b>Kuti despacho</b><span>A despacho made to clear what's in the way, usually burned so attachments release quickly and cleanly.</span></div>
+      </div>
+      <p>Your first two envelopes are close cousins of the kuti: you're clearing what's in the way. Week three is where ayni comes in.</p>
+    </div>
+
+    <div class="try">
+      <p class="tag">Try this on Day 21 · optional</p>
+      <p>Before the third envelope goes to the fire, make it a small offering of thanks. Tuck in a few things that mean something to you: a pinch of seeds or rice, a flower petal, a square of chocolate, three leaves you breathe a "thank you" into. Weeks one and two let go. Week three lets go <em>and gives back.</em></p>
+    </div>
+
+    <p class="note">A nod, not a replica. The despacho is a living tradition held by Andean paqos, and nothing here stands in for it. If it calls you, sit in one led by someone trained in the lineage.</p>
+
+    <h3 style="margin-top:1.4em">Read more</h3>
+    <ul class="links">
+      <li><a href="https://www.theosophical.org/publications/quest-magazine/despacho-a-q-ero-gift-to-the-earth" target="_blank" rel="noopener"><span class="t"><span class="k">Start here</span>Despacho: A Q'ero Gift to the Earth</span><span class="s">Christina Pateros, <em>Quest</em> magazine, Summer 2017. The clearest short read: what goes into a despacho, what each piece means, and why most go to the fire.</span></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Ayni" target="_blank" rel="noopener"><span class="t"><span class="k">The idea</span>Ayni</span><span class="s">The Andean principle of reciprocity, between people, and between people and the living world.</span></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Pachamama" target="_blank" rel="noopener"><span class="t"><span class="k">Who receives it</span>Pachamama</span><span class="s">The Andean Earth Mother, and how she's honored.</span></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Q%27ero" target="_blank" rel="noopener"><span class="t"><span class="k">The people</span>The Q'ero</span><span class="s">Who they are, where they live, and why so many seekers travel to sit with them.</span></a></li>
+      <li><a href="https://simonandschuster.co.uk/books/Masters-of-the-Living-Energy/Joan-Parisi-Wilcox/9781594770128" target="_blank" rel="noopener"><span class="t"><span class="k">Go deep</span>Masters of the Living Energy</span><span class="s">Joan Parisi Wilcox (Inner Traditions, 2004). The mystical world of the Q'ero, from more than forty hours of interviews with six paqos.</span></a></li>
+    </ul>
+  </section>
+
+  <!-- ── Why ── -->
+  <section class="sec" id="why">
+    <img class="glyph" src="./assets/crescent-light.png" alt="">
+    <p class="eyebrow">Why do this?</p>
+    <h2>Because your mind is <em>crowded.</em></h2>
+    <p>Because you've been carrying thoughts you didn't even know were there. Because once you release them, you'll sleep more deeply, breathe easier, and start to feel your higher self guiding you.</p>
+    <p>This practice works because you're not holding back. You're not editing yourself for anyone, not even you. And you're not keeping it, because you wouldn't wipe your ass and then store the toilet paper in a drawer for safekeeping. You're burning it, releasing it, letting it go.</p>
+    <div class="voices">
+      <div class="voice">"I've never slept so well in my life."</div>
+      <div class="voice">"It was like my higher self finally had a microphone."</div>
+      <div class="voice">"By day 11, I couldn't find anything negative to write… so I wrote about gratitude instead."</div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="sec" id="faq">
+    <p class="eyebrow">FAQs</p>
+    <h2>Before you <em>begin.</em></h2>
+    <details><summary>When should I start?</summary><p>Whenever you can make the time. You'll never "find" time, so make it. Sooner is better than later.</p></details>
+    <details><summary>What do I need?</summary><p>5 to 15 minutes a day, a pen, a legal pad, three envelopes, and a fire every 7 days.</p></details>
+    <details><summary>What if I can't start a fire?</summary><p>Use water. Submerge the envelopes in a river, ocean, lake, or even your sink or tub. Tear them up and let the water carry them away.</p></details>
+    <details><summary>What if I write something really dark or scary?</summary><p>Perfect. That means it's working. The page is the safest place for dragon's fire. You're not your thoughts, you're giving them a place to exit so they don't rot inside you. And remember, it all goes to the fire (or water). You don't carry it anymore.</p></details>
+    <details><summary>Should I reread what I wrote?</summary><p>No. Rereading is how the noise gets back in the door. Write it, fold it, envelope it, and let the fire have it.</p></details>
+    <details><summary>What if I miss a day?</summary><p>Pick the pen back up the next day and keep going. Nobody's grading this. The envelope still goes to the fire on its day.</p></details>
+  </section>
+
+  <!-- ── Share ── -->
+  <section class="sec" id="share">
+    <img class="glyph" src="./assets/ibis-light.png" alt="">
+    <p class="eyebrow">Day 21 · Tell me how it went</p>
+    <h2>What did the fire <em>make room for?</em></h2>
+    <p>When your third envelope has burned, I'd love to hear from you. Answer whatever you like below, and the button will open an email with your answers already in it. Nothing is sent until you press send in your own email.</p>
+
+    <form class="share" id="form" onsubmit="return false">
+      <div class="q">
+        <span class="qn">01 · Sleep</span>
+        <span class="qt">Compared with Day 1, how are you sleeping?</span>
+        <span class="qh">Falling asleep, staying asleep, waking before the alarm.</span>
+        <div class="scale" data-name="Sleep">
+          <label><input type="radio" name="sleep" value="Worse"><span>Worse</span></label>
+          <label><input type="radio" name="sleep" value="About the same"><span>About the same</span></label>
+          <label><input type="radio" name="sleep" value="A little better"><span>A little better</span></label>
+          <label><input type="radio" name="sleep" value="Much better"><span>Much better</span></label>
+          <label><input type="radio" name="sleep" value="Best sleep I can remember"><span>Best I can remember</span></label>
+        </div>
+        <textarea name="sleepNote" placeholder="Anything you noticed about your nights?"></textarea>
+      </div>
+
+      <div class="q">
+        <span class="qn">02 · Lightness</span>
+        <span class="qt">Do you feel lighter? Where do you feel it?</span>
+        <span class="qh">In the body, the chest, the shoulders, the way you walk into a room.</span>
+        <div class="scale">
+          <label><input type="radio" name="light" value="Not yet"><span>Not yet</span></label>
+          <label><input type="radio" name="light" value="A little lighter"><span>A little</span></label>
+          <label><input type="radio" name="light" value="Noticeably lighter"><span>Noticeably</span></label>
+          <label><input type="radio" name="light" value="Like I set something down"><span>Like I set something down</span></label>
+        </div>
+        <textarea name="lightNote" placeholder="Where in your body, and what does lighter feel like?"></textarea>
+      </div>
+
+      <div class="q">
+        <span class="qn">03 · The noise</span>
+        <span class="qt">How loud is the running commentary now, compared with when you started?</span>
+        <span class="qh">The voice that wouldn't shut up.</span>
+        <div class="scale">
+          <label><input type="radio" name="noise" value="Just as loud"><span>Just as loud</span></label>
+          <label><input type="radio" name="noise" value="Somewhat quieter"><span>Somewhat quieter</span></label>
+          <label><input type="radio" name="noise" value="Much quieter"><span>Much quieter</span></label>
+          <label><input type="radio" name="noise" value="Mostly quiet"><span>Mostly quiet</span></label>
+        </div>
+      </div>
+
+      <div class="q">
+        <span class="qn">04 · What came through</span>
+        <span class="qt">What surprised you? What came out that you didn't know you were carrying?</span>
+        <span class="qh">And did gratitude sneak in? If so, when?</span>
+        <textarea name="surprise" placeholder="No details needed. The shape of it is plenty."></textarea>
+      </div>
+
+      <div class="q">
+        <span class="qn">05 · To the next person</span>
+        <span class="qt">What would you tell a friend who's about to start Day 1?</span>
+        <span class="qh">One sentence is perfect.</span>
+        <textarea name="friend" placeholder="&quot;Just start. And don't reread it.&quot;"></textarea>
+      </div>
+
+      <div class="meta">
+        <div><label for="nm">Your first name (optional)</label><input type="text" id="nm" name="name" autocomplete="given-name"></div>
+        <div><label for="dc">Days you wrote (optional)</label><input type="text" id="dc" name="days" inputmode="numeric" placeholder="e.g. 19 of 21"></div>
+      </div>
+      <label class="check"><input type="checkbox" name="ok"> You may share my words, first name only or anonymously, to encourage someone else to begin.</label>
+
+      <div class="actions">
+        <button type="button" class="btn solid" id="send">Write the email</button>
+        <button type="button" class="btn ghost" id="copy">Copy my answers</button>
+        <span class="copied" id="copied" aria-live="polite"></span>
+      </div>
+
+      <div class="voice-note">
+        <img src="./assets/horus-light.png" alt="">
+        <p><strong>Rather say it out loud?</strong> Record a voice memo on your phone, two minutes or twenty, and attach it to the email instead. Talk about your sleep, how light you feel, and whatever came through.</p>
+      </div>
+    </form>
+    <p class="note">The email goes to <span id="addr"></span>. Webmail not opening? "Copy my answers" puts everything on your clipboard so you can paste it into any email.</p>
+  </section>
+
+</main>
+
+<section class="close">
+  <div class="wrap">
+    <p class="kicker">Day 1 is whenever you say</p>
+    <p class="spoken">Clear the noise.<br><em>Hear your soul.</em></p>
+    <a class="btn solid" href="#days">Mark my Day 1</a>
+  </div>
+</section>
+
+<footer>
+  <img src="./assets/logo-inline-light.png" alt="Christopher Hager">
+  <div><a href="https://www.cahager.com" target="_blank" rel="noopener">cahager.com</a></div>
+  <div class="credit">Words by Christopher Hager · Built with SAGE</div>
+</footer>
+
+<script>
+(function(){
+  const ADDR = 'hello@cahager.com';
+  const $ = s => document.querySelector(s);
+  $('#addr').textContent = ADDR;
+
+  /* Flower of Life, drawn in gold: 19 circles inside a double ring. */
+  const r = 20, svg = $('#fol'), parts = [];
+  for (let q = -2; q <= 2; q++) for (let s = -2; s <= 2; s++) {
+    const t = -q - s; if (Math.abs(t) > 2) continue;
+    const x = r * (q + s / 2), y = r * (s * Math.sqrt(3) / 2);
+    parts.push(`<circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${r}"/>`);
+  }
+  svg.innerHTML = `<defs><clipPath id="clip"><circle r="${r*3}"/></clipPath></defs>` +
+    `<g clip-path="url(#clip)">${parts.join('')}</g>` +
+    `<circle class="ring" r="${r*3}"/><circle class="ring" r="${r*3+4}"/><circle class="dash" r="${r*3+11}"/>`;
+
+  /* Tracker: start date and marked days live in this browser only. */
+  const KEY = 'purge-journal-v1';
+  const st = Object.assign({start:'', done:[]}, JSON.parse(localStorage.getItem(KEY) || '{}'));
+  const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+  const grid = $('#grid'), startEl = $('#start');
+  startEl.value = st.start;
+
+  function today(){
+    if (!st.start) return 0;
+    const [y,m,d] = st.start.split('-').map(Number);
+    const a = new Date(y, m-1, d), n = new Date(); n.setHours(0,0,0,0);
+    return Math.floor((n - a) / 86400000) + 1;
+  }
+  function render(){
+    const t = today();
+    grid.innerHTML = '';
+    for (let i = 1; i <= 21; i++) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'day';
+      if (i % 7 === 0) b.classList.add('fire');
+      if (st.done.includes(i)) b.classList.add('done');
+      if (i === t) b.classList.add('today');
+      b.textContent = i;
+      b.setAttribute('aria-pressed', st.done.includes(i));
+      b.setAttribute('aria-label', `Day ${i}` + (i % 7 === 0 ? ', envelope to the fire' : ''));
+      b.onclick = () => {
+        st.done = st.done.includes(i) ? st.done.filter(x => x !== i) : st.done.concat(i);
+        save(); render();
+      };
+      grid.appendChild(b);
+    }
+    const n = st.done.length, s = $('#status');
+    if (!st.start) { s.innerHTML = n ? `<b>${n}</b> of 21 written.` : 'Pick your Day 1 and the page will keep count.'; return; }
+    let line;
+    if (t < 1) line = 'Day 1 is coming. Get the legal pad ready.';
+    else if (t > 21) line = 'All 21 days are behind you. How did it go? Tell me below.';
+    else if (t % 7 === 0) line = `Today is <b>Day ${t}</b>. Envelope to the fire tonight.`;
+    else line = `Today is <b>Day ${t}</b>. Next fire on Day ${Math.ceil(t/7)*7}.`;
+    s.innerHTML = `${line} <b>${n}</b> of 21 written.`;
+  }
+  startEl.onchange = () => { st.start = startEl.value; save(); render(); };
+  render();
+
+  /* Timer with a soft bell made in the browser, no audio file needed. */
+  let mins = 10, left = 600, tick = null;
+  const clock = $('#clock'), go = $('#go');
+  const show = () => { clock.textContent = `${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`; };
+  function bell(){
+    try {
+      const ac = new (window.AudioContext || window.webkitAudioContext)();
+      [528, 792].forEach((f, i) => {
+        const o = ac.createOscillator(), g = ac.createGain();
+        o.type = 'sine'; o.frequency.value = f;
+        g.gain.setValueAtTime(0.0001, ac.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.25 / (i + 1), ac.currentTime + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 4);
+        o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + 4.1);
+      });
+    } catch (e) {}
+  }
+  function stop(){ clearInterval(tick); tick = null; go.textContent = 'Begin'; }
+  document.querySelectorAll('[data-min]').forEach(b => b.onclick = () => {
+    document.querySelectorAll('[data-min]').forEach(x => x.classList.remove('on'));
+    b.classList.add('on'); mins = +b.dataset.min; stop(); left = mins * 60; clock.classList.remove('end'); show();
+  });
+  go.onclick = () => {
+    if (tick) { stop(); return; }
+    if (left <= 0) left = mins * 60;
+    clock.classList.remove('end'); go.textContent = 'Pause';
+    tick = setInterval(() => {
+      left--; show();
+      if (left <= 0) { stop(); clock.textContent = 'Done'; clock.classList.add('end'); bell(); }
+    }, 1000);
+  };
+  $('#reset').onclick = () => { stop(); left = mins * 60; clock.classList.remove('end'); show(); };
+  show();
+
+  /* Day 21 email: builds a plain-text message from whatever was answered. */
+  const f = $('#form');
+  const val = n => { const el = f.elements[n]; return el ? (el.value || '').trim() : ''; };
+  const pick = n => { const el = f.querySelector(`input[name="${n}"]:checked`); return el ? el.value : ''; };
+  function compose(){
+    const L = [];
+    const add = (q, ...a) => { const t = a.filter(Boolean).join('\n'); if (t) L.push(q + '\n' + t + '\n'); };
+    add('1. SLEEP · Compared with Day 1, how am I sleeping?', pick('sleep'), val('sleepNote'));
+    add('2. LIGHTNESS · Do I feel lighter? Where?', pick('light'), val('lightNote'));
+    add('3. THE NOISE · How loud is the commentary now?', pick('noise'));
+    add('4. WHAT CAME THROUGH', val('surprise'));
+    add('5. TO A FRIEND STARTING DAY 1', val('friend'));
+    if (val('days')) L.push('Days I wrote: ' + val('days') + '\n');
+    L.push(f.elements.ok.checked ? 'You may share my words (first name only or anonymously).' : 'Please keep my words private.');
+    const nm = val('name');
+    return { subject: 'My 21-Day Purge Journal' + (nm ? ' · ' + nm : ''),
+             body: 'Hi Christopher,\n\nI finished the 21-Day Purge Journal. Here is how it went.\n\n' + L.join('\n') + (nm ? '\n\n' + nm : '') };
+  }
+  $('#send').onclick = () => {
+    const m = compose();
+    location.href = `mailto:${ADDR}?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body)}`;
+  };
+  $('#copy').onclick = async () => {
+    const m = compose(), text = `To: ${ADDR}\nSubject: ${m.subject}\n\n${m.body}`;
+    try { await navigator.clipboard.writeText(text); $('#copied').textContent = 'Copied. Paste it into any email.'; }
+    catch (e) { $('#copied').textContent = 'Copy was blocked here. Use "Write the email" instead.'; }
+  };
+
+  /* Jump nav highlights the section in view. */
+  const links = [...document.querySelectorAll('.jump a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  addEventListener('scroll', () => {
+    const y = scrollY + 120; let cur = -1;
+    secs.forEach((s, i) => { if (s.offsetTop <= y) cur = i; });
+    links.forEach((a, i) => a.classList.toggle('on', i === cur));
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
